@@ -66,10 +66,7 @@ import {
 // Initialize MCP server with enhanced metadata and capabilities
 const server = new Server({
   name: "docker-mcp-server",
-  version: "1.0.0",
-  description: "Comprehensive Docker container and image management server for AI assistants",
-  author: "Docker MCP Server Team",
-  license: "ISC"
+  version: "1.0.0"
 }, {
   capabilities: {
     tools: {},
